@@ -1,0 +1,1 @@
+#adding colors for specific nucleotides
