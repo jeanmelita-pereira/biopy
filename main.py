@@ -2,7 +2,7 @@ import random
 from random import choice
 
 from DNAtoolkit import *
-dna="atgcg"
+dna="atgcgcgtgcatgtgatgtag"
 c=validateseq(dna)
 print(c)
 
@@ -22,3 +22,19 @@ print(rna)
 #revcomp
 r=ReverseComp(dna)
 print(r)
+
+#translate to dna to protein
+prot=TranslateSeq(dna,1)
+print(prot)
+
+#codon frequency
+codonfreq=CodonFreQOfSeq(dna)
+print(codonfreq)
+
+#codonfreq of specific aminoacid
+spefifreq=SpecificCodonFreq(dna,"_")
+print(spefifreq)
+
+#orf find 6 ,3 of forward and 3 of reverse strand
+orf=orfind(dna)
+print(orf)
